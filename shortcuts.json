@@ -1,0 +1,14 @@
+{
+  "updatedAt": "2026-12-07",
+  "shortcuts": [
+    { "id": "def-eoffice", "group": "Văn phòng & Điều hành", "icon": "📑", "title": "eOffice", "desc": "Văn phòng điện tử", "url": "https://eoffice.vbsp.vn/" },
+    { "id": "def-mail", "group": "Văn phòng & Điều hành", "icon": "✉️", "title": "VBSP Email", "desc": "Thư điện tử OWA", "url": "https://mail.vbsp.vn/owa" },
+    { "id": "def-tdkt", "group": "Văn phòng & Điều hành", "icon": "🏆", "title": "QL TDKT", "desc": "Thi đua khen thưởng", "url": "https://tdkt.vbsp.vn" },
+    { "id": "def-idc", "group": "Nghiệp vụ & Core Banking", "icon": "🏦", "title": "Intellect iDC", "desc": "Hệ thống Core iDC", "url": "https://idc.vbsp.vn:7011/ARXSSO/oauth/doLogin" },
+    { "id": "def-tdcs-web", "group": "Nghiệp vụ & Core Banking", "icon": "📊", "title": "QLTDCS - WebADMIN", "desc": "Quản trị TDCS", "url": "https://tdcs.vbsp.vn" },
+    { "id": "def-tdcs-be", "group": "Nghiệp vụ & Core Banking", "icon": "⚙️", "title": "QLTDCS - BACKEND", "desc": "Backend TDCS", "url": "http://10.63.41.53:8080" },
+    { "id": "def-tdcs-ekyc", "group": "Nghiệp vụ & Core Banking", "icon": "🪪", "title": "QLTDCS - eKYC", "desc": "Xác thực eKYC", "url": "http://10.63.41.64:3013/cmsgw/nhcsxh_sth/login" },
+    { "id": "def-htvhud", "group": "Vận hành & Hỗ trợ CNTT", "icon": "🛠️", "title": "QTVHUD", "desc": "Quản trị vận hành ứng dụng", "url": "https://qtvhud.vbsp.vn:1443" },
+    { "id": "def-offline", "group": "Vận hành & Hỗ trợ CNTT", "icon": "💿", "title": "Offline Install", "desc": "Kho cài đặt nội bộ", "url": "http://10.63.16.52/VbspOffline" }
+  ]
+}
