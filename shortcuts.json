@@ -2,6 +2,7 @@
   "updatedAt": "2026-12-07",
   "shortcuts": [
     { "id": "def-eoffice", "group": "Văn phòng & Điều hành", "icon": "📑", "title": "eOffice", "desc": "Văn phòng điện tử", "url": "https://eoffice.vbsp.vn/" },
+    { "id": "def-adm-eoffice", "group": "Văn phòng & Điều hành", "icon": "🛡️", "title": "Admin eOffice", "desc": "Quản trị eOffice", "url": "https://adm-eoffice.vbsp.vn/dang-nhap" },
     { "id": "def-mail", "group": "Văn phòng & Điều hành", "icon": "✉️", "title": "VBSP Email", "desc": "Thư điện tử OWA", "url": "https://mail.vbsp.vn/owa" },
     { "id": "def-tdkt", "group": "Văn phòng & Điều hành", "icon": "🏆", "title": "QL TDKT", "desc": "Thi đua khen thưởng", "url": "https://tdkt.vbsp.vn" },
     { "id": "def-idc", "group": "Nghiệp vụ & Core Banking", "icon": "🏦", "title": "Intellect iDC", "desc": "Hệ thống Core iDC", "url": "https://idc.vbsp.vn:7011/ARXSSO/oauth/doLogin" },
