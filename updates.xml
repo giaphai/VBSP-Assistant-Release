@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
+  <app appid='difcpmeggccmokgbheloocnkeiofbmdl'>
+    <updatecheck codebase='https://github.com/giaphai/VBSP-Assistant-Release/releases/latest/download/VBSP-Assistant.crx' version='2026.12.24.1' />
+  </app>
+</gupdate>
